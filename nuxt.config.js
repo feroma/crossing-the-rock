@@ -2,7 +2,7 @@
 let development = process.env.NODE_ENV !== 'production'
 
 
-let base = development ? '/' : '/crossing-the-rock/'
+let base = development || true ? '/' : '/crossing-the-rock/'
 //let baseURL = development  ? "http://data-crossing.local/" : 'https://www.stage72.info/crossing-manzoni/api/'
 
 // let base = development ? '/' : '/cm_dev/'
