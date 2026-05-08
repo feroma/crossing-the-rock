@@ -2366,3 +2366,13 @@ $topGapMd: 160px;
   }
 
 }
+
+.intro-section {
+  .item-layout-hero {
+    .picture-wrapper {
+      picture {
+        height: 100vh;
+      }
+    }
+  }
+}

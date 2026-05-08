@@ -60,9 +60,9 @@
                   </p>
                 </div>
                 <div class="col-12 col-sm-4">
-                  <p class="text-gray-1 text-center text-sm-right m-0 pr-2 d-block">
-                    {{ footer_labels[1] }}
-                  </p>
+<!--                  <p class="text-gray-1 text-center text-sm-right m-0 pr-2 d-block">-->
+<!--                    {{ footer_labels[1] }}-->
+<!--                  </p>-->
                   <site-socials/>
                 </div>
               </div>
@@ -88,19 +88,22 @@
               </div>
               <div ref="companyDetails" class="company-details text-white text-right">
                 <p>
-                  <strong>Luxury House S.r.l.</strong><br>
-                  Via Villalba 2 – 95024 Acireale (CT)<br>
-                  REA - CT - 301284<br> Registro d'impresa Sud Est Sicilia<br>
-
+<!--                  <strong>Luxury House S.r.l.</strong><br>-->
+<!--                  Via Villalba 2 – 95024 Acireale (CT)<br>-->
+<!--                  REA - CT - 301284<br> Registro d'impresa Sud Est Sicilia<br>-->
+                  <strong>Alfio Puglisi</strong><br>
+                  Via Scalo Grande 14 – 95024 Acireale (CT)<br>
+                  P.IVA: 04678170871 - Registro d'impresa Sud Est Sicilia<br>
+                  REA – CT - 322181
                 </p>
                 <ul class="list-unstyled">
 
 
 
 <!--                  <li><strong>Crossing Manzoni:</strong> <span>CIN IT015146B4CBIQTWEY</span></li>-->
-                  <li><strong>Crossing Condotti:</strong> <span>CIN IT058091B4TGH49IP7</span></li>
-                  <li><strong>Crossing Corso:</strong> <span>CIN IT058091C2X4WJ8ECY</span></li>
-                  <li><strong>Casa Crossing:</strong> <span>CIN IT058091B4MWC5CQSF</span></li>
+                  <li><strong>CIN</strong> IT087004B4DDUYF933</li>
+                  <li><strong>CIR</strong> 19087004B405330</li>
+<!--                  <li><strong>Casa Crossing:</strong> <span>CIN IT058091B4MWC5CQSF</span></li>-->
 <!--                  <li><strong>Crossing The Rock:</strong> <span>CIN IT087004B4DDUYF933</span></li>-->
 
 

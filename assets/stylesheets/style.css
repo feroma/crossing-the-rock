@@ -8635,4 +8635,7 @@ section {
       .company-details li span {
         min-width: 275px; } }
 
+.intro-section .item-layout-hero .picture-wrapper picture {
+  height: 100vh; }
+
 /*# sourceMappingURL=style.css.map */
