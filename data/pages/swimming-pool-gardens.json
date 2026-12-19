@@ -1,0 +1,253 @@
+{
+    "options": {
+        "hideCollection": true
+    },
+    "sections": [
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "intro-section"
+            ],
+            "items": [
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6 col-lg-4",
+                    "title": {
+                        "tag": "h1",
+                        "class": "text-white text-center mb-2",
+                        "content": "Swimming Pool & Gardens"
+                    },
+                    "body": {
+                        "class": "h5 text-center text-white text-uppercase",
+                        "html": ""
+                    },
+                    "image": {
+                        "filename": "ctr_pool_01.jpg",
+                        "description": "Swimming Pool & Gardens",
+                        "class": "patina-1"
+                    },
+                    "book_row": false
+                }
+            ]
+        },
+        {
+            "layout": "container",
+            "tag": "section",
+            "class": [
+                "description-section bg-white  py-3 py-sm-5"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12 col-lg-10",
+                    "title": {
+                        "tag": "h2",
+                        "class": "h2 text-center text-gray-5 mb-3 mb-md-4",
+                        "content": "Reconnect with nature and nurture your soul."
+                    },
+                    "body": {
+                        "class": "text-center text-gray-5",
+                        "html": "<p>The terraced gardens are a delightful mix of lush palms and other trees while the flowers are exotic splashes of colour that brighten the colour palette. At the far end you will find a gazebo equipped with table, chairs and a barbeque. Whether you’re looking for the perfect yoga spot, ready to get going with an outdoor workout or simply want to lay back and take it all in, there is a corner of the garden for everyone. The view poolside overlooks the sea and has loungers dotted around the paved perimeter, prepared with fresh towels daily for convenience.</p>"
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "grid1",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white py-sm-gutter _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "filename": "ctr_pool_02.jpg",
+                    "description": "Swimming Pool & Gardens | Crossing The Rock",
+                    "class": "full-height"
+                },
+                {
+                    "filename": "ctr_pool_03.jpg",
+                    "description": "Swimming Pool & Gardens | Crossing The Rock",
+                    "class": "pb-gutter half-height"
+                },
+                {
+                    "filename": "ctr_pool_04.jpg",
+                    "description": "Swimming Pool & Gardens | Crossing The Rock",
+                    "class": "pb-gutter half-height"
+                }
+            ]
+        },
+        {
+            "layout": "grid5",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "html": "<span class=\"_h2 h3 d-block text-serif text-gray-5 mb-3 mb-md-4\">The gardens are a joy to behold.</span>",
+                    "class": "text-center"
+                },
+                {
+                    "filename": "ctr_pool_05.jpg",
+                    "description": "Swimming Pool & Gardens | Crossing The Rock"
+                }
+            ]
+        },
+        {
+            "layout": "grid4",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white py-sm-gutter _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "filename": "ctr_pool_06.jpg",
+                    "description": "Swimming Pool & Gardens | Crossing The Rock"
+                },
+                {
+                    "html": "<span class=\"_h2 h3 d-block text-serif text-gray-5 mb-3 mb-md-4\">While away the days with the sound of the sea to keep you company.</span>",
+                    "class": "text-center",
+                    "parentClass": "bordered-bottom"
+                }
+            ]
+        },
+        {
+            "layout": "features",
+            "tag": "section",
+            "class": [
+                "features-section bg-white "
+            ],
+            "items": [
+                {
+                    "title": "Large Pool + Sun Loungers",
+                    "html": "<p></p>"
+                },
+                {
+                    "title": "Canopied sea-view Pergola",
+                    "html": "<p></p>"
+                },
+                {
+                    "title": "Barbecue",
+                    "html": "<p></p>"
+                }
+            ]
+        },
+        {
+            "layout": "grid1",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white py-sm-gutter _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "filename": "ctr_pool_07.jpg",
+                    "description": "Swimming Pool & Gardens | Crossing The Rock",
+                    "class": "full-height"
+                },
+                {
+                    "filename": "ctr_pool_08.jpg",
+                    "description": "Swimming Pool & Gardens | Crossing The Rock",
+                    "class": "pb-gutter half-height"
+                },
+                {
+                    "filename": "ctr_pool_09.jpg",
+                    "description": "Swimming Pool & Gardens | Crossing The Rock",
+                    "class": "pb-gutter half-height"
+                }
+            ]
+        },
+        {
+            "layout": "grid0",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white py-sm-gutter _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "filename": "ctr_pool_10.jpg",
+                    "description": "Swimming Pool & Gardens | Crossing The Rock"
+                }
+            ]
+        },
+        {
+            "layout": "grid4",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white py-sm-gutter _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "filename": "ctr_pool_11.jpg",
+                    "description": "Swimming Pool & Gardens | Crossing The Rock"
+                },
+                {
+                    "html": "<span class=\"_h2 h3 d-block text-serif text-gray-5 mb-3 mb-md-4\">Poolside lounging that starts with reading, leads to napping and ends in happy hour.</span>",
+                    "class": "text-center",
+                    "parentClass": "bordered-bottom"
+                }
+            ]
+        },
+        {
+            "layout": "amenities",
+            "class": [
+                "amenities-section bg-white  py-2 py-sm-5"
+            ],
+            "tag": "section",
+            "title": "Villa's Features and Amenities",
+            "items1": [
+                "Daily maid service",
+                "Cook on request",
+                "Daily continental breakfast*",
+                "Pool (LxW in m) 10x5",
+                "Air conditioning and heating",
+                "Safe for storing valuables",
+                "Lift",
+                "Washing machine",
+                "Dishwasher",
+                "Microwave oven",
+                "Landline phone",
+                "Laptop computer"
+            ],
+            "items2": [
+                "Printer",
+                "SKY TV",
+                "DVD player",
+                "Stereo",
+                "WI-FI internet",
+                "Barbecue",
+                "Table tennis",
+                "Technogym treadmill ",
+                "Sea views",
+                "Easy walk to beach/sea access**",
+                "Walking distance to restaurants***",
+                "Walking distance to shop***"
+            ],
+            "body": {
+                "class": "text-gray-5 text-center",
+                "html": "<p>*One member of staff is responsible for the preparation of breakfast.\r\n This service includes grocery shopping for breakfast items, preparing the table for \r\n breakfast and cleaning up afterwards. Please note that food costs are extra and should be paid locally \r\n in cash upon presentation of receipts.</p>\r\n<p>**From the bathing platforms along the seafront of Santa Maria La Scala.</p>\r\n<p>***There are a couple of restaurants, a café and a small shop in Santa Maria La Scala.</p>"
+            }
+        },
+        {
+            "layout": "room-list",
+            "class": [
+                "room-list-section bg-white py-2"
+            ],
+            "tag": "section",
+            "title": "Explore the rest of the Villa",
+            "body": ""
+        }
+    ],
+    "title": "Swimming Pool & Gardens | Crossing The Rock",
+    "meta": {
+        "image": "ctr_pool_meta.jpg",
+        "image_width": 1200,
+        "image_height": 627,
+        "description": "Descrizione Swimming Pool & Gardens.",
+        "og:title": "Swimming Pool & Gardens | Crossing The Rock",
+        "og:image": "ctr_pool_meta.jpg",
+        "og:description": "Descrizione Swimming Pool & Gardens."
+    }
+}

@@ -2,12 +2,10 @@
 let development = process.env.NODE_ENV !== 'production'
 
 
-let base = development || true ? '/' : '/crossing-the-rock/'
-//let baseURL = development  ? "http://data-crossing.local/" : 'https://www.stage72.info/crossing-manzoni/api/'
-
-// let base = development ? '/' : '/cm_dev/'
-let baseURL = development  ? "http://data-crossing-the-rock.local" : 'https://www.stage72.info/crossing-the-rock/api/'
-import axios from 'axios'
+// Il sito è alla radice di www.crossingtherock.it
+let base = '/'
+// Le immagini stanno in static/photos (stesse sottocartelle del vecchio _repo su stage72)
+let imageBaseUrl = development ? '/photos' : 'https://www.crossingtherock.it/photos'
 export default {
   // Global page headers: https://go.nuxtjs.dev/config-head
   head: {
@@ -46,7 +44,6 @@ export default {
 
   // Plugins to run before rendering page: https://go.nuxtjs.dev/config-plugins
   plugins: [
-    '~/plugins/axios',
     '~/plugins/commons',
     '~/plugins/scroll-to-top.js',
     { src: '~plugins/v-calendar.js', ssr: false, mode: 'client' },
@@ -66,16 +63,12 @@ export default {
 
   // Modules: https://go.nuxtjs.dev/config-modules
   modules: [
-    // https://go.nuxtjs.dev/axios
-    '@nuxtjs/axios',
     '@nuxtjs/robots',
    // '@nuxtjs/sitemap'
   ],
 
-  // Axios module configuration: https://go.nuxtjs.dev/config-axios
-  axios: {
-    // Workaround to avoid enforcing hard-coded localhost:3000: https://github.com/nuxt-community/axios-module/issues/308
-    baseURL: baseURL,
+  env: {
+    imageBaseUrl
   },
 
   // Build Configuration: https://go.nuxtjs.dev/config-build

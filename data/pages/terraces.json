@@ -1,0 +1,263 @@
+{
+    "options": {
+        "hideCollection": true
+    },
+    "sections": [
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "intro-section"
+            ],
+            "items": [
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6 col-lg-4",
+                    "title": {
+                        "tag": "h1",
+                        "class": "text-white text-center mb-2",
+                        "content": "Terraces"
+                    },
+                    "body": {
+                        "class": "h5 text-center text-white text-uppercase",
+                        "html": ""
+                    },
+                    "image": {
+                        "filename": "ctr_exterior_01.jpg",
+                        "description": "Terraces",
+                        "class": "patina-1"
+                    },
+                    "book_row": false
+                }
+            ]
+        },
+        {
+            "layout": "container",
+            "tag": "section",
+            "class": [
+                "description-section bg-white  py-3 py-sm-5"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12 col-lg-10",
+                    "title": {
+                        "tag": "h2",
+                        "class": "h2 text-center text-gray-5 mb-3 mb-md-4",
+                        "content": "Where you will while away the hours and days in the blink of an eye."
+                    },
+                    "body": {
+                        "class": "text-center text-gray-5",
+                        "html": "<p>For some, the terrace is the ultimate holiday spot. \r\nYou have the view of the horizon on one side and the convenience of the villa to the other. \r\nThe fresh sea air will blow away the cobwebs leaving you feel refreshed and invigorated, Sicilian style!</p>"
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "grid4",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "filename": "ctr_exterior_02.jpg",
+                    "description": "Terraces | Crossing The Rock"
+                },
+                {
+                    "html": "<span class=\"_h2 h3 d-block text-serif text-gray-5 mb-3 mb-md-4\">Bask in the brilliant sunshine, retreat to the cool shade or enjoy a meal al fresco.</span>",
+                    "class": "text-center text-sans font-weight-light",
+                    "parentClass": "bordered-top bordered-bottom"
+                }
+            ]
+        },
+        {
+            "layout": "container",
+            "tag": "section",
+            "class": [
+                "description-section bg-white  py-3 py-sm-5"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12 col-lg-10",
+                    "title": {
+                        "tag": "h2",
+                        "class": "h2 text-center text-gray-5 mb-3 mb-md-4",
+                        "content": ""
+                    },
+                    "body": {
+                        "class": "text-center text-gray-5",
+                        "html": "<p>Crossing the Rock has three terraces. The dining room has its own private terrace extending the dining space to include indoor-outdoor functionality. There is a large terrace wraparound terrace that runs along the front of the villa, directly above the shoreline. The garden terrace is located close to the kitchen and is perfect for casual outdoor dining.</p>"
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "grid0",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white py-sm-gutter _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "filename": "ctr_exterior_03.jpg",
+                    "description": "Terraces | Crossing The Rock"
+                }
+            ]
+        },
+        {
+            "layout": "features",
+            "tag": "section",
+            "class": [
+                "features-section bg-white "
+            ],
+            "items": [
+                {
+                    "title": "Central Terrace",
+                    "html": "<p>Facing: the village + the sea</p>"
+                },
+                {
+                    "title": "Dining Room Terrace",
+                    "html": "<p>Facing: the sea + the dock + the village</p>"
+                },
+                {
+                    "title": "Living Area Terrace",
+                    "html": "<p>Facing: the sea + the pool + the gardens</p>"
+                }
+            ]
+        },
+        {
+            "layout": "grid5",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white py-sm-gutter _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "html": "<span class=\"_h2 h3 d-block text-serif text-gray-5 mb-3 mb-md-4\">Every meal is a special occasion with a setting like this. This is what memories are made of.</span>",
+                    "class": "text-center text-sans font-weight-light",
+                    "parentClass": "bordered-top"
+                },
+                {
+                    "filename": "ctr_exterior_04.jpg",
+                    "description": "Terraces | Crossing The Rock"
+                }
+            ]
+        },
+        {
+            "layout": "grid3",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white py-sm-gutter _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "filename": "ctr_exterior_05.jpg",
+                    "description": "Terraces | Crossing The Rock"
+                },
+                {
+                    "html": "<span class=\"_h2 h3 d-block text-serif text-gray-5 mb-3 mb-md-4\"><em>“Life is a combination of magic and pasta”</em><br><br>Federico Fellini, Italian Film Director and Screenwriter</span>",
+                    "class": "text-center text-sans font-weight-light"
+                },
+                {
+                    "filename": "ctr_exterior_06.jpg",
+                    "description": "Terraces | Crossing The Rock"
+                }
+            ]
+        },
+        {
+            "layout": "grid0",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white py-sm-gutter _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "filename": "ctr_exterior_07.jpg",
+                    "description": "Terraces | Crossing The Rock"
+                }
+            ]
+        },
+        {
+            "layout": "grid4",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white py-sm-gutter _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "filename": "ctr_exterior_08.jpg",
+                    "description": "Terraces | Crossing The Rock"
+                },
+                {
+                    "html": "<span class=\"_h2 h3 d-block text-serif text-gray-5 mb-3 mb-md-4\">Breakfast tastes better when accompanied by a sweet sea breeze.</span>",
+                    "class": "text-center",
+                    "parentClass": "bordered-bottom"
+                }
+            ]
+        },
+        {
+            "layout": "amenities",
+            "class": [
+                "amenities-section bg-white  py-2 py-sm-5"
+            ],
+            "tag": "section",
+            "title": "Villa's Features and Amenities",
+            "items1": [
+                "Daily maid service",
+                "Cook on request",
+                "Daily continental breakfast*",
+                "Pool (LxW in m) 10x5",
+                "Air conditioning and heating",
+                "Safe for storing valuables",
+                "Lift",
+                "Washing machine",
+                "Dishwasher",
+                "Microwave oven",
+                "Landline phone",
+                "Laptop computer"
+            ],
+            "items2": [
+                "Printer",
+                "SKY TV",
+                "DVD player",
+                "Stereo",
+                "WI-FI internet",
+                "Barbecue",
+                "Table tennis",
+                "Technogym treadmill ",
+                "Sea views",
+                "Easy walk to beach/sea access**",
+                "Walking distance to restaurants***",
+                "Walking distance to shop***"
+            ],
+            "body": {
+                "class": "text-gray-5 text-center",
+                "html": "<p>*One member of staff is responsible for the preparation of breakfast.\r\n This service includes grocery shopping for breakfast items, preparing the table for \r\n breakfast and cleaning up afterwards. Please note that food costs are extra and should be paid locally \r\n in cash upon presentation of receipts.</p>\r\n<p>**From the bathing platforms along the seafront of Santa Maria La Scala.</p>\r\n<p>***There are a couple of restaurants, a café and a small shop in Santa Maria La Scala.</p>"
+            }
+        },
+        {
+            "layout": "room-list",
+            "class": [
+                "room-list-section bg-white py-2"
+            ],
+            "tag": "section",
+            "title": "Explore the rest of the Villa",
+            "body": ""
+        }
+    ],
+    "title": "Terraces | Crossing The Rock",
+    "meta": {
+        "image": "ctr_exterior_meta.jpg",
+        "image_width": 1200,
+        "image_height": 627,
+        "description": "Descrizione Terraces.",
+        "og:title": "Terraces | Crossing The Rock",
+        "og:image": "ctr_exterior_meta.jpg",
+        "og:description": "Descrizione Terraces."
+    }
+}

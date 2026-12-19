@@ -1,0 +1,249 @@
+{
+    "options": {
+        "hideCollection": true
+    },
+    "sections": [
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "intro-section"
+            ],
+            "items": [
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6 col-lg-4",
+                    "title": {
+                        "tag": "h1",
+                        "class": "text-white text-center mb-2",
+                        "content": "Dining and Living Rooms"
+                    },
+                    "body": {
+                        "class": "h5 text-center text-white text-uppercase",
+                        "html": ""
+                    },
+                    "image": {
+                        "filename": "ctr_living_01.jpg",
+                        "description": "Dining and Living Rooms",
+                        "class": "patina-1"
+                    },
+                    "book_row": false
+                }
+            ]
+        },
+        {
+            "layout": "container",
+            "tag": "section",
+            "class": [
+                "description-section bg-white  py-3 py-sm-5"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12 col-lg-10",
+                    "title": {
+                        "tag": "h2",
+                        "class": "h2 text-center text-gray-5 mb-3 mb-md-4",
+                        "content": "Live. Lounge. Laugh."
+                    },
+                    "body": {
+                        "class": "text-center text-gray-5",
+                        "html": "<p>Crossing the Rock has been carefully designed for you to use each space as you please. The interior furnishings lend themselves to casual holiday lounging or embracing formality. You set the tone! The living areas are made up of two interconnecting lounge spaces and one formal dining room with its own terrace.</p>"
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "grid5",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "html": "<span class=\"_h2 h3 d-block text-serif text-gray-5 mb-3 mb-md-4\">Classically Italian with a light dreamy colour pallet.</span>",
+                    "class": "text-center",
+                    "parentClass": "bordered-top"
+                },
+                {
+                    "filename": "ctr_living_02.jpg",
+                    "description": "Dining and Living Rooms | Crossing The Rock"
+                }
+            ]
+        },
+        {
+            "layout": "grid1",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white py-sm-gutter _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "filename": "ctr_living_03.jpg",
+                    "description": "Dining and Living Rooms | Crossing The Rock",
+                    "class": "full-height"
+                },
+                {
+                    "filename": "ctr_living_04.jpg",
+                    "description": "Dining and Living Rooms | Crossing The Rock",
+                    "class": "pb-gutter half-height"
+                },
+                {
+                    "filename": "ctr_living_05.jpg",
+                    "description": "Dining and Living Rooms | Crossing The Rock",
+                    "class": "pb-gutter half-height"
+                }
+            ]
+        },
+        {
+            "layout": "features",
+            "tag": "section",
+            "class": [
+                "features-section bg-white "
+            ],
+            "items": [
+                {
+                    "title": "Two interconnecting living rooms",
+                    "html": ""
+                },
+                {
+                    "title": "A formal dining room. Seats up to 14 at the dining table",
+                    "html": ""
+                },
+                {
+                    "title": "A space of 120 square meters",
+                    "html": ""
+                }
+            ]
+        },
+        {
+            "layout": "grid4",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white py-sm-gutter _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "filename": "ctr_living_06.jpg",
+                    "description": "Dining and Living Rooms | Crossing The Rock"
+                },
+                {
+                    "filename": "ctr_living_07.jpg",
+                    "description": "Dining and Living Rooms | Crossing The Rock"
+                }
+            ]
+        },
+        {
+            "layout": "grid5",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white py-sm-gutter _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "filename": "ctr_living_08.jpg",
+                    "description": "Dining and Living Rooms | Crossing The Rock"
+                },
+                {
+                    "filename": "ctr_living_09.jpg",
+                    "description": "Dining and Living Rooms | Crossing The Rock"
+                }
+            ]
+        },
+        {
+            "layout": "grid3",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white py-sm-gutter _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "filename": "ctr_living_10.jpg",
+                    "description": "Dining and Living Rooms | Crossing The Rock"
+                },
+                {
+                    "html": "<span class=\"_h2 h3 d-block text-serif text-gray-5 mb-3 mb-md-4\">The table is laid for dinner, did someone say dress to impress? Let the serata begin!</span>",
+                    "class": "text-center"
+                },
+                {
+                    "filename": "ctr_living_11.jpg",
+                    "description": "Dining and Living Rooms | Crossing The Rock"
+                }
+            ]
+        },
+        {
+            "layout": "grid0",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white py-sm-gutter _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "filename": "ctr_living_12.jpg",
+                    "description": "Dining and Living Rooms | Crossing The Rock"
+                }
+            ]
+        },
+        {
+            "layout": "amenities",
+            "class": [
+                "amenities-section bg-white  py-2 py-sm-5"
+            ],
+            "tag": "section",
+            "title": "Villa's Features and Amenities",
+            "items1": [
+                "Daily maid service",
+                "Cook on request",
+                "Daily continental breakfast*",
+                "Pool (LxW in m) 10x5",
+                "Air conditioning and heating",
+                "Safe for storing valuables",
+                "Lift",
+                "Washing machine",
+                "Dishwasher",
+                "Microwave oven",
+                "Landline phone",
+                "Laptop computer"
+            ],
+            "items2": [
+                "Printer",
+                "SKY TV",
+                "DVD player",
+                "Stereo",
+                "WI-FI internet",
+                "Barbecue",
+                "Table tennis",
+                "Technogym treadmill ",
+                "Sea views",
+                "Easy walk to beach/sea access**",
+                "Walking distance to restaurants***",
+                "Walking distance to shop***"
+            ],
+            "body": {
+                "class": "text-gray-5 text-center",
+                "html": "<p>*One member of staff is responsible for the preparation of breakfast.\r\n This service includes grocery shopping for breakfast items, preparing the table for \r\n breakfast and cleaning up afterwards. Please note that food costs are extra and should be paid locally \r\n in cash upon presentation of receipts.</p>\r\n<p>**From the bathing platforms along the seafront of Santa Maria La Scala.</p>\r\n<p>***There are a couple of restaurants, a café and a small shop in Santa Maria La Scala.</p>"
+            }
+        },
+        {
+            "layout": "room-list",
+            "class": [
+                "room-list-section bg-white py-2"
+            ],
+            "tag": "section",
+            "title": "Explore the rest of the Villa",
+            "body": ""
+        }
+    ],
+    "title": "Dining and Living Rooms | Crossing The Rock",
+    "meta": {
+        "image": "ctr_living_meta.jpg",
+        "image_width": 1200,
+        "image_height": 627,
+        "description": "Crossing the Rock has been carefully designed for you to use each space as you please. The interior furnishings lend themselves to casual holiday lounging or embracing formality. You set the tone! The living areas are made up of two interconnecting lounge spaces and one formal dining room with its own terrace.",
+        "og:title": "Dining and Living Rooms | Crossing The Rock",
+        "og:image": "ctr_living_meta.jpg",
+        "og:description": "Crossing the Rock has been carefully designed for you to use each space as you please. The interior furnishings lend themselves to casual holiday lounging or embracing formality. You set the tone! The living areas are made up of two interconnecting lounge spaces and one formal dining room with its own terrace."
+    }
+}

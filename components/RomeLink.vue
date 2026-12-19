@@ -27,11 +27,6 @@ export default {
       return this.$store.getters.getCurrentLanguage === 'en'?'':this.$store.getters.getCurrentLanguage
 
     },
-    ImageBaseUrl () {
-      let development = process.env.NODE_ENV !== 'production'
-      let base = development ? '/' : '/crossing-manzoni/'
-      return base + development ? 'https://www.stage72.info/crossing-manzoni/photos' : '/photos'
-    },
   },
   methods:{
   }

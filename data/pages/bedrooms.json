@@ -1,0 +1,253 @@
+{
+    "options": {
+        "hideCollection": true
+    },
+    "sections": [
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "intro-section"
+            ],
+            "items": [
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6 col-lg-4",
+                    "title": {
+                        "tag": "h1",
+                        "class": "text-white text-center mb-2",
+                        "content": "Bedrooms"
+                    },
+                    "body": {
+                        "class": "h5 text-center text-white text-uppercase",
+                        "html": ""
+                    },
+                    "image": {
+                        "filename": "ctr_rooms_01.jpg",
+                        "description": "Bedrooms",
+                        "class": "patina-1"
+                    },
+                    "book_row": false
+                }
+            ]
+        },
+        {
+            "layout": "container",
+            "tag": "section",
+            "class": [
+                "description-section bg-white  py-3 py-sm-5"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12 col-lg-10",
+                    "title": {
+                        "tag": "h2",
+                        "class": "h2 text-center text-gray-5 mb-3 mb-md-4",
+                        "content": "Doze into your dream world."
+                    },
+                    "body": {
+                        "class": "text-center text-gray-5",
+                        "html": "<p>Five double bedrooms designed with serenity in mind are paired with four sleek modern bathrooms.\r\nThe drapes, bedding and furniture are made from luxurious Italian cotton and linen in calming tones with just a touch of character to bring the spaces to life.</p>"
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "grid5",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "html": "<span class=\"h3 d-block text-serif text-gray-5 mb-3 mb-md-4\">Snooze, sleep, laze and recharge.</span> Each bedroom is uniquely decorated, all pieces have been carefully selected to conform to a cohesive design aesthetic that defines the villa as being contemporary and sophisticated while set in a historic context. Shutters open out onto the terrace and to the view of the deep blue sea beyond.",
+                    "class": "text-center text-sans font-weight-light",
+                    "parentClass": "bordered-top"
+                },
+                {
+                    "filename": "ctr_rooms_02.jpg",
+                    "description": "Bedrooms | Crossing The Rock"
+                }
+            ]
+        },
+        {
+            "layout": "grid1",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white py-sm-gutter _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "filename": "ctr_rooms_03.jpg",
+                    "description": "Bedrooms | Crossing The Rock",
+                    "class": "full-height"
+                },
+                {
+                    "filename": "ctr_rooms_04.jpg",
+                    "description": "Bedrooms | Crossing The Rock",
+                    "class": "pb-gutter half-height"
+                },
+                {
+                    "filename": "ctr_rooms_05.jpg",
+                    "description": "Bedrooms | Crossing The Rock",
+                    "class": "pb-gutter half-height"
+                }
+            ]
+        },
+        {
+            "layout": "features",
+            "tag": "section",
+            "class": [
+                "features-section bg-white "
+            ],
+            "items": [
+                {
+                    "title": "Guests",
+                    "html": "<p>10</p>"
+                },
+                {
+                    "title": "Bedrooms",
+                    "html": "<p>5</p>"
+                },
+                {
+                    "title": "Bathrooms",
+                    "html": "<p>4</p>"
+                }
+            ]
+        },
+        {
+            "layout": "grid4",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white py-sm-gutter _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "filename": "ctr_rooms_06.jpg",
+                    "description": "Bedrooms | Crossing The Rock"
+                },
+                {
+                    "filename": "ctr_rooms_07.jpg",
+                    "description": "Bedrooms | Crossing The Rock"
+                }
+            ]
+        },
+        {
+            "layout": "grid3",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white py-sm-gutter _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "filename": "ctr_rooms_08.jpg",
+                    "description": "Bedrooms | Crossing The Rock"
+                },
+                {
+                    "html": "<span class=\"h3 d-block text-serif text-gray-5 mb-3 mb-md-4\">A sunroom with Technogym equipment completes the master bedroom.</span>",
+                    "class": "text-center"
+                },
+                {
+                    "filename": "ctr_rooms_09.jpg",
+                    "description": "Bedrooms | Crossing The Rock"
+                }
+            ]
+        },
+        {
+            "layout": "grid5",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white py-sm-gutter _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "html": "<span class=\"h3 d-block text-serif text-gray-5 mb-3 mb-md-4\">The bathrooms are fresh and neat with clean lines, natural tones and constructed from premium materials.</span>",
+                    "class": "text-center"
+                },
+                {
+                    "filename": "ctr_rooms_10.jpg",
+                    "description": "Bedrooms | Crossing The Rock"
+                }
+            ]
+        },
+        {
+            "layout": "grid5",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white py-sm-gutter _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "filename": "ctr_rooms_11.jpg",
+                    "description": "Bedrooms | Crossing The Rock"
+                },
+                {
+                    "filename": "ctr_rooms_12.jpg",
+                    "description": "Bedrooms | Crossing The Rock"
+                }
+            ]
+        },
+        {
+            "layout": "amenities",
+            "class": [
+                "amenities-section bg-white  py-2 py-sm-5"
+            ],
+            "tag": "section",
+            "title": "Villa's Features and Amenities",
+            "items1": [
+                "Daily maid service",
+                "Cook on request",
+                "Daily continental breakfast*",
+                "Pool (LxW in m) 10x5",
+                "Air conditioning and heating",
+                "Safe for storing valuables",
+                "Lift",
+                "Washing machine",
+                "Dishwasher",
+                "Microwave oven",
+                "Landline phone",
+                "Laptop computer"
+            ],
+            "items2": [
+                "Printer",
+                "SKY TV",
+                "DVD player",
+                "Stereo",
+                "WI-FI internet",
+                "Barbecue",
+                "Table tennis",
+                "Technogym treadmill ",
+                "Sea views",
+                "Easy walk to beach/sea access**",
+                "Walking distance to restaurants***",
+                "Walking distance to shop***"
+            ],
+            "body": {
+                "class": "text-gray-5 text-center",
+                "html": "<p>*One member of staff is responsible for the preparation of breakfast.\r\n This service includes grocery shopping for breakfast items, preparing the table for \r\n breakfast and cleaning up afterwards. Please note that food costs are extra and should be paid locally \r\n in cash upon presentation of receipts.</p>\r\n<p>**From the bathing platforms along the seafront of Santa Maria La Scala.</p>\r\n<p>***There are a couple of restaurants, a café and a small shop in Santa Maria La Scala.</p>"
+            }
+        },
+        {
+            "layout": "room-list",
+            "class": [
+                "room-list-section bg-white py-2"
+            ],
+            "tag": "section",
+            "title": "Explore the rest of the Villa",
+            "body": ""
+        }
+    ],
+    "title": "Bedrooms | Crossing The Rock",
+    "meta": {
+        "image": "ctr_rooms_meta.jpg",
+        "image_width": 1200,
+        "image_height": 627,
+        "description": "Descrizione Bedrooms.",
+        "og:title": "Bedrooms | Crossing The Rock",
+        "og:image": "ctr_rooms_meta.jpg",
+        "og:description": "Descrizione Bedrooms."
+    }
+}

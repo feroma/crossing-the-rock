@@ -1,0 +1,191 @@
+{
+    "options": {
+        "hideCollection": true
+    },
+    "sections": [
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "intro-section"
+            ],
+            "items": [
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6 col-lg-4",
+                    "title": {
+                        "tag": "h1",
+                        "class": "text-white text-center mb-2",
+                        "content": "Kitchen and Den"
+                    },
+                    "body": {
+                        "class": "h5 text-center text-white text-uppercase",
+                        "html": ""
+                    },
+                    "image": {
+                        "filename": "ctr_kitchen_01.jpg",
+                        "description": "Kitchen and Den",
+                        "class": "patina-1"
+                    },
+                    "book_row": false
+                }
+            ]
+        },
+        {
+            "layout": "container",
+            "tag": "section",
+            "class": [
+                "description-section bg-white  py-3 py-sm-5"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12 col-lg-10",
+                    "title": {
+                        "tag": "h2",
+                        "class": "h2 text-center text-gray-5 mb-3 mb-md-4",
+                        "content": "A modern kitchen fit for aspiring chefs (or maybe just grab a coffee and head down to the pool…)!"
+                    },
+                    "body": {
+                        "class": "text-center text-gray-5",
+                        "html": "<p>The kitchen is fully equipped with new appliances, designed with contemporary materials and finishings, and has plenty of space to prepare meals for large groups. \r\nTake a trip to the local market and try your hand at some new recipes or leave the food prep to the cook and enjoy your time in your private villa. \r\nThe den is conveniently located next to the kitchen with a TV and couches perfect for kids to take a break but still be close by.</p>"
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "grid4",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white py-sm-gutter _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "filename": "ctr_kitchen_02.jpg",
+                    "description": "Kitchen and Den | Crossing The Rock"
+                },
+                {
+                    "filename": "ctr_kitchen_03.jpg",
+                    "description": "Kitchen and Den | Crossing The Rock"
+                }
+            ]
+        },
+        {
+            "layout": "features",
+            "tag": "section",
+            "class": [
+                "features-section bg-white "
+            ],
+            "items": [
+                {
+                    "title": "Fully equipped kitchen",
+                    "html": "<p></p>"
+                },
+                {
+                    "title": "Den",
+                    "html": "<p></p>"
+                },
+                {
+                    "title": "60sqm size",
+                    "html": "<p></p>"
+                }
+            ]
+        },
+        {
+            "layout": "grid5",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white py-sm-gutter _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "filename": "ctr_kitchen_04.jpg",
+                    "description": "Kitchen and Den | Crossing The Rock"
+                },
+                {
+                    "filename": "ctr_kitchen_05.jpg",
+                    "description": "Kitchen and Den | Crossing The Rock"
+                }
+            ]
+        },
+        {
+            "layout": "grid4",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white py-sm-gutter _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "filename": "ctr_kitchen_06.jpg",
+                    "description": "Kitchen and Den | Crossing The Rock"
+                },
+                {
+                    "html": "<span class=\"_h2 h3 d-block text-serif text-gray-5 mb-3 mb-md-4\">Time for cartoons or a movie perhaps? SKY TV is set up and ready to go!</span>",
+                    "class": "text-center",
+                    "parentClass": "bordered-bottom"
+                }
+            ]
+        },
+        {
+            "layout": "amenities",
+            "class": [
+                "amenities-section bg-white  py-2 py-sm-5"
+            ],
+            "tag": "section",
+            "title": "Villa's Features and Amenities",
+            "items1": [
+                "Daily maid service",
+                "Cook on request",
+                "Daily continental breakfast*",
+                "Pool (LxW in m) 10x5",
+                "Air conditioning and heating",
+                "Safe for storing valuables",
+                "Lift",
+                "Washing machine",
+                "Dishwasher",
+                "Microwave oven",
+                "Landline phone",
+                "Laptop computer"
+            ],
+            "items2": [
+                "Printer",
+                "SKY TV",
+                "DVD player",
+                "Stereo",
+                "WI-FI internet",
+                "Barbecue",
+                "Table tennis",
+                "Technogym treadmill ",
+                "Sea views",
+                "Easy walk to beach/sea access**",
+                "Walking distance to restaurants***",
+                "Walking distance to shop***"
+            ],
+            "body": {
+                "class": "text-gray-5 text-center",
+                "html": "<p>*One member of staff is responsible for the preparation of breakfast.\r\n This service includes grocery shopping for breakfast items, preparing the table for \r\n breakfast and cleaning up afterwards. Please note that food costs are extra and should be paid locally \r\n in cash upon presentation of receipts.</p>\r\n<p>**From the bathing platforms along the seafront of Santa Maria La Scala.</p>\r\n<p>***There are a couple of restaurants, a café and a small shop in Santa Maria La Scala.</p>"
+            }
+        },
+        {
+            "layout": "room-list",
+            "class": [
+                "room-list-section bg-white py-2"
+            ],
+            "tag": "section",
+            "title": "Explore the rest of the Villa",
+            "body": ""
+        }
+    ],
+    "title": "Kitchen and Den | Crossing The Rock",
+    "meta": {
+        "image": "ctr_kitchen_meta.jpg",
+        "image_width": 1200,
+        "image_height": 627,
+        "description": "Descrizione Kitchen and Den.",
+        "og:title": "Kitchen and Den | Crossing The Rock",
+        "og:image": "ctr_kitchen_meta.jpg",
+        "og:description": "Descrizione Kitchen and Den."
+    }
+}

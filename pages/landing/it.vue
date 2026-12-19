@@ -198,11 +198,6 @@ export default {
     contents () {
       return this.$store.getters.getContents
     },
-    ImageBaseUrl () {
-      let development = process.env.NODE_ENV !== 'production'
-     // let base = development ? '/' : '/crossing-manzoni/'
-      return  development ?  '/photos' : 'https://www.crossingtherock.it/photos'
-    },
 
     gallery () {
       return this.$store.state.gallery
