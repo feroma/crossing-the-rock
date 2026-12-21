@@ -172,12 +172,12 @@ export default {
         {
           hid:'url',
           name:'url',
-          content:'https://www.crossingtherockcom'+this.navItem.slug,
+          content:'https://www.crossingtherock.com'+this.navItem.slug,
         },
         {
           hid:'og:url',
           name:'og:url',
-          content:'https://www.crossingtherockcom'+this.navItem.slug,
+          content:'https://www.crossingtherock.com'+this.navItem.slug,
         }
       )
     }
