@@ -2,10 +2,10 @@
 let development = process.env.NODE_ENV !== 'production'
 
 
-// Il sito è alla radice di www.crossingtherock.it
+// Il sito è alla radice di www.crossingtherockcom
 let base = '/'
 // Le immagini stanno in static/photos (stesse sottocartelle del vecchio _repo su stage72)
-let imageBaseUrl = development ? '/photos' : 'https://www.crossingtherock.it/photos'
+let imageBaseUrl = development ? '/photos' : 'https://www.crossingtherockcom/photos'
 export default {
   // Global page headers: https://go.nuxtjs.dev/config-head
   head: {
