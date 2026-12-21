@@ -51,7 +51,8 @@
           </div>
           <div class="col-12 col-cc2 d-sm-flex">
             <img class="img-fluid align-self-end pb-2 pb-md-0"
-                 :src="ImageBaseUrl+'/montenapoleone.jpg'">
+                 :src="ImageBaseUrl+'/montenapoleone.jpg'"
+                 :alt="imgAlt({ filename: 'montenapoleone.jpg' })">
             <p class="text-small d-block d-sm-none" v-html="contents.section2.par2"/>
           </div>
           <div class="col-12 col-cc1"></div>
@@ -139,7 +140,7 @@
       <div class="container">
         <div class="row">
           <div class="col-12 logo-line">
-            <img src="~/assets/images/crossing_the_rock_LOGO_1x.png" class="img-fluid">
+            <img src="~/assets/images/crossing_the_rock_LOGO_1x.png" class="img-fluid" alt="Crossing the Rock">
           </div>
 <!--          <div class="col-12 col-sm-6">-->
 <!--            <p class="pr-sm-5" v-html="contents.section5.par1"/>-->
@@ -197,11 +198,6 @@ export default {
 
     contents () {
       return this.$store.getters.getContents
-    },
-    ImageBaseUrl () {
-      let development = process.env.NODE_ENV !== 'production'
-     // let base = development ? '/' : '/crossing-manzoni/'
-      return  development ?  '/photos' : 'https://www.crossingtherock.it/photos'
     },
 
     gallery () {

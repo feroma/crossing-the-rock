@@ -1,0 +1,100 @@
+{
+    "sections": [
+        {
+            "layout": "contacts",
+            "tag": "section",
+            "class": [
+                "intro-section  bg-gray-6"
+            ],
+            "column": "col-12 col-sm-9 \r\n\tcol-md-8 offset-md-1  \r\n\tcol-lg-6 offset-lg-2 \r\n\tpy-5  px-2 px-md-5 \r\n\tpt-md-min\r\n\td-flex flex-column justify-content-center",
+            "second_column": "colum-bg bg-gray-3\r\n\tcol-md-3 \r\n\tcol-lg-4  \r\n\tpx-2 pt-3 pt-md-5 order-md-2",
+            "image": {
+                "filename": "contacts.jpg",
+                "description": "Let’s get in touch",
+                "class": "img-center"
+            },
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "",
+                    "class": [
+                        "pr-lg-5"
+                    ],
+                    "title": {
+                        "tag": "h1",
+                        "class": "h2 font-weight-normal text-white mb-3 mb-md-4",
+                        "content": "Breathe in the holiday air, breathe out your year."
+                    },
+                    "body": {
+                        "class": "text-gray-1",
+                        "html": "<p>We are proud to have an exclusive partnership with The Thinking Traveller, (voted best villa rental company in the world eight years in a row!).<br><br> \r\nThe Thinking Traveller is headquartered in London with local representatives in Sicily to ensure in-person assistance and consistent quality.</p>"
+                    }
+                },
+                {
+                    "layout": "contact-item",
+                    "class": [
+                        "py-1"
+                    ],
+                    "tag": "div",
+                    "title": {
+                        "class": "",
+                        "text_class": "text-white text-uppercase",
+                        "content": "Call us"
+                    },
+                    "body": {
+                        "class": "text-gray-2",
+                        "content": "You can reach us for any special requests or enquiries at:"
+                    },
+                    "value": {
+                        "class": "text-white h4 font-weight-bold",
+                        "content": "<a href=\"tel:+390669920633\">+39 0669920633</a>"
+                    },
+                    "icon": "phone"
+                },
+                {
+                    "layout": "contact-item",
+                    "class": [
+                        "py-1"
+                    ],
+                    "tag": "div",
+                    "title": {
+                        "class": "",
+                        "text_class": "text-white text-uppercase",
+                        "content": ""
+                    },
+                    "body": {
+                        "class": "text-gray-2",
+                        "content": "Bookings are managed by The Thinking Traveller in London:"
+                    },
+                    "value": {
+                        "class": "text-white h4 font-weight-bold",
+                        "content": "<a href=\"tel:+442081319476\">+44 2081319476</a>"
+                    },
+                    "icon": ""
+                },
+                {
+                    "layout": "contact-item",
+                    "class": [
+                        "py-1"
+                    ],
+                    "tag": "div",
+                    "title": {
+                        "class": "",
+                        "text_class": "text-white text-uppercase",
+                        "content": "Visit us"
+                    },
+                    "body": {
+                        "class": "text-gray-2",
+                        "content": "Click here to find us on the map:"
+                    },
+                    "value": {
+                        "class": "text-white h4 font-weight-bold",
+                        "content": "<a href=\"https://www.google.it/maps/place/Via+Scalo+Grande,+14%2F18,+95024+Acireale+CT/@37.6188876,15.1716501,17z/data=!3m1!4b1!4m5!3m4!1s0x1313f9aa220b80f9:0xd262cc9562d65865!8m2!3d37.6188834!4d15.174225?entry=ttu&g_ep=EgoyMDI0MTExOS4yIKXMDSoASAFQAw%3D%3D\" target=\"_blank\"> Via Scalo Grande, 14/18 <br>\r\n                  95024 - Santa Maria La Scala, Acireale (CT)<br>Sicily - Italy</a>"
+                    },
+                    "icon": "pin"
+                }
+            ]
+        }
+    ]
+}

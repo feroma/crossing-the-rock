@@ -1,0 +1,32 @@
+{
+    "it": [
+        "/it",
+        "/it/la-villa",
+        "/it/location",
+        "/it/team-e-servizi",
+        "/it/gallery",
+        "/it/contatti",
+        "/it/stampa",
+        "/it/privacy",
+        "/it/saloni-sala-da-pranzo",
+        "/it/camere",
+        "/it/zona-giorno-cucina",
+        "/it/terrazze",
+        "/it/piscina-parco"
+    ],
+    "en": [
+        "/",
+        "/the-villa",
+        "/location",
+        "/team-and-services",
+        "/gallery",
+        "/contact-us",
+        "/press",
+        "/privacy",
+        "/dining-living-rooms",
+        "/bedrooms",
+        "/kitchen",
+        "/terraces",
+        "/swimming-pool-gardens"
+    ]
+}

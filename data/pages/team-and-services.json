@@ -1,0 +1,208 @@
+{
+    "sections": [
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "intro-section"
+            ],
+            "items": [
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6 col-lg-4",
+                    "title": {
+                        "tag": "h1",
+                        "class": "text-white text-center mb-0",
+                        "content": "The Ins & Outs of our Villa."
+                    },
+                    "body": {
+                        "class": "text-white text-center",
+                        "html": ""
+                    },
+                    "image": {
+                        "filename": "ctr_service_01.jpg",
+                        "description": "",
+                        "class": "patina-1"
+                    },
+                    "class": [
+                        "mobile-bottom-arrow"
+                    ]
+                }
+            ]
+        },
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "description-section bg-white  py-3 pt-lg-4"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6",
+                    "title": {
+                        "tag": "h2",
+                        "class": "h3 text-serif text-center text-gray-5 mb-3 mb-md-4",
+                        "content": "Crossing the Rock is where fond lifelong holiday memories are made and where you will dream about returning to once you get home!"
+                    },
+                    "body": {
+                        "class": "text-center text-gray-5",
+                        "html": ""
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "container",
+            "tag": "section",
+            "class": [
+                "service-intro-section",
+                "py-1",
+                "py-lg-3"
+            ],
+            "items": [
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6 col-lg-4",
+                    "title": {
+                        "tag": "h2",
+                        "class": "text-white text-center mb-0",
+                        "content": ""
+                    },
+                    "body": {
+                        "class": "text-white text-center",
+                        "html": ""
+                    },
+                    "image": {
+                        "filename": "ctr_service_02.jpg",
+                        "description": "",
+                        "class": ""
+                    },
+                    "class": [
+                        "no-arrow"
+                    ]
+                }
+            ]
+        },
+        {
+            "layout": "container",
+            "tag": "section",
+            "class": [
+                "description-section bg-white   py-1 py-sm-3"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6",
+                    "title": {
+                        "tag": "h2",
+                        "class": "h3 text-sans text-center text-gray-5 mb-2 mb-md-3",
+                        "content": "Here’s how it works."
+                    },
+                    "body": {
+                        "class": "text-center text-gray-5",
+                        "html": "<p>Ring the bell and our team will let you in and greet you right away!</p>"
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "service-table-section bg-white  py-1 py-sm-3 pb-3"
+            ],
+            "items": [
+                {
+                    "layout": "table",
+                    "items": [
+                        {
+                            "title": "We’re here to welcome you and see you off",
+                            "body": "<p>Check-in from 4pm</p>\r\n<p>Check-out by 10am</p>"
+                        },
+                        {
+                            "title": "Housekeeping",
+                            "body": "<p>Each morning the housekeeper spends five hours cleaning from top to bottom, \r\nwhile the groundskeeper tidies and maintains the gardens keeping the outdoor spaces neat and tidy. They have one day off.</p>"
+                        },
+                        {
+                            "title": "Breakfast & Main Meals",
+                            "body": "<p>A continental breakfast is prepared fresh each morning based on guest preferences. The breakfast manager goes to purchase the ingredients fresh and serves breakfast at your preferred time. This service includes setting the table and clean up afterwards. \r\nPlease note that food costs are extra and should be paid locally in cash upon presentation of receipts.</p>\r\n<p>For any other meals, our cook extraordinaire is ready to amaze you with her delicious dishes on request.</p>"
+                        },
+                        {
+                            "title": "Pool",
+                            "body": "<p>Our pool is filled with entirely natural water using no chemicals whatsoever. We drain the pool and replace it twice a week to keep it fresh.</p>\r\n<p>Please note that there is no real shallow end in the pool, whose minimum depth is 1.3m.</p>"
+                        },
+                        {
+                            "title": "Sea Access",
+                            "body": "<p>The sea access in front of this property is via rocks and so may not be possible to use if the sea is rough. \r\nPlease note that it is also immediately deep and therefore not ideal for less confident swimmers.</p>"
+                        },
+                        {
+                            "title": "Wi-Fi",
+                            "body": "<p>We offer free WI-FI throughout the property.</p>"
+                        },
+                        {
+                            "title": "House Rules",
+                            "body": "<p>Cots can be added on request.</p>\r\n<p>Small pets are allowed on request.</p>\r\n<p>Crossing The Rock is a smoke free environment.</p>"
+                        },
+                        {
+                            "title": "Mobility and Access",
+                            "body": "<p>The number of steps that must be negotiated to get into and/or around this property might make it \r\nunsuitable for people with mobility problems.</p>"
+                        },
+                        {
+                            "title": "Parking",
+                            "body": "<p>There is no private parking at this villa, though public parking is available nearby.</p>"
+                        },
+                        {
+                            "title": "Crossing Together",
+                            "body": "<p>If there are more than 10 in your group, why not book Crossing Together, which includes Casa alla Scala, \r\na beautifully appointed apartment sleeping six below Crossing the Rock?</p>"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "layout": "amenities",
+            "class": [
+                "amenities-section bg-white  py-2 py-sm-5"
+            ],
+            "tag": "section",
+            "title": "Villa's Features and Amenities",
+            "items1": [
+                "Daily maid service",
+                "Cook on request",
+                "Daily continental breakfast*",
+                "Pool (LxW in m) 10x5",
+                "Air conditioning and heating",
+                "Safe for storing valuables",
+                "Lift",
+                "Washing machine",
+                "Dishwasher",
+                "Microwave oven",
+                "Landline phone",
+                "Laptop computer"
+            ],
+            "items2": [
+                "Printer",
+                "SKY TV",
+                "DVD player",
+                "Stereo",
+                "WI-FI internet",
+                "Barbecue",
+                "Table tennis",
+                "Technogym treadmill ",
+                "Sea views",
+                "Easy walk to beach/sea access**",
+                "Walking distance to restaurants***",
+                "Walking distance to shop***"
+            ],
+            "body": {
+                "class": "text-gray-5 text-center",
+                "html": "<p>*One member of staff is responsible for the preparation of breakfast.\r\n This service includes grocery shopping for breakfast items, preparing the table for \r\n breakfast and cleaning up afterwards. Please note that food costs are extra and should be paid locally \r\n in cash upon presentation of receipts.</p>\r\n<p>**From the bathing platforms along the seafront of Santa Maria La Scala.</p>\r\n<p>***There are a couple of restaurants, a café and a small shop in Santa Maria La Scala.</p>"
+            }
+        }
+    ]
+}

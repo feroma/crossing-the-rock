@@ -1,0 +1,55 @@
+{
+    "options": {
+        "hideCollection": false
+    },
+    "sections": [
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "header-spacing-section",
+                "bg-gray-5"
+            ]
+        },
+        {
+            "layout": "container",
+            "tag": "section",
+            "class": [
+                "description-section bg-white  pt-3 _py-sm-5"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-small",
+                    "title": {
+                        "tag": "h1",
+                        "class": "h1 text-center text-gray-5 mb-3 mb-md-4",
+                        "content": "A villa prepared with your ultimate holiday experience in mind."
+                    },
+                    "body": {
+                        "class": "text-center text-gray-5",
+                        "html": "<p>Crossing the Rock is for groups of friends or families that want to have a holiday together but not necessarily be together the whole time. The villa itself has plenty of outdoor spaces, from the terraces to the gardens, to the pool. Alternatively, the interior includes two living rooms, a den and a dining room.<br>Each person can have their own holiday experience whether it’s inside with a book or catching some sun poolside. A day out can be for the adventurous ones, off in search of Mount Etna or some wine tasting, or instead, for the whole group to enjoy a meal in a restaurant and some boutique shopping. Your Crossing the Rock holiday is what you make of it.</p>"
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "room-grid",
+            "class": [
+                "room-grid-section bg-white py-2"
+            ],
+            "tag": "section"
+        }
+    ],
+    "title": "The Villa | Crossing The Rock",
+    "meta": {
+        "image": "ctr_rooms_meta.jpg",
+        "image_width": 1200,
+        "image_height": 627,
+        "description": "Crossing the Rock has been carefully designed for you to use each space as you please. The interior furnishings lend themselves to casual holiday lounging or embracing formality. You set the tone! The living areas are made up of two interconnecting lounge spaces and one formal dining room with its own terrace.",
+        "og:title": "Rooms | Crossing The Rock",
+        "og:image": "ctr_rooms_meta.jpg",
+        "og:description": "Crossing the Rock has been carefully designed for you to use each space as you please. The interior furnishings lend themselves to casual holiday lounging or embracing formality. You set the tone! The living areas are made up of two interconnecting lounge spaces and one formal dining room with its own terrace."
+    }
+}

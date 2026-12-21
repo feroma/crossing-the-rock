@@ -1,0 +1,563 @@
+{
+    "sections": [
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "welcome-section intro-section"
+            ],
+            "items": [
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6 col-lg-6",
+                    "title": {
+                        "tag": "h1",
+                        "class": "text-white text-center font-weight-normal mb-2",
+                        "content": "A villa by the sea.<br>Unforgettable memories waiting to be made."
+                    },
+                    "image": {
+                        "filename": "ctr_home_01.jpg",
+                        "description": "Crossing The Rock | Welcome",
+                        "class": "patina-1"
+                    },
+                    "book_row": false
+                }
+            ]
+        },
+        {
+            "layout": "launch",
+            "tag": "section",
+            "class": [
+                "lauch-section py-3 py-lg-5"
+            ],
+            "title": {
+                "tag": "h2",
+                "class": "",
+                "content": "An antique villa, a quaint fishing village, estate gardens with sea views, and you."
+            },
+            "body": {
+                "class": "par-ind pr-0 pr-sm-2 pr-xl-5 d-block pb-3 pb-sm-0",
+                "html": "Crossing the Rock offers privacy, terraces perfect for balmy Italian evenings, \r\na large garden and views of the horizon that will inspire and soothe you each morning.<br><br>\r\nA captivating natural pool is nestled between the waterfront to one side and lush green vegetation to the other.<br><br>\r\nThe villa is located at the end of the fishing village of Santa Maria La Scala, a tiny town lost in time with charm to spare. <br><br>\r\nZoom out and you’ll see that we are between Catania and Taormina with Mount Etna behind us.\r\nThis is Mediterranean holidaying at its best."
+            },
+            "image": {
+                "filename": "home_02.jpg",
+                "description": ""
+            },
+            "cta": {
+                "label": "Explore the Area",
+                "href": "location",
+                "link": true
+            }
+        },
+        {
+            "layout": "grid0",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white py-sm-gutter _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "filename": "ctr_home_b01.jpg",
+                    "description": "Crossing The Rock | Villa in Sicily"
+                }
+            ]
+        },
+        {
+            "layout": "container",
+            "tag": "section",
+            "class": [
+                "description-section bg-white  py-3 py-sm-5"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12 col-sm-10",
+                    "title": {
+                        "tag": "h3",
+                        "class": "h3 text-serif text-center text-gray-5 mb-3 mb-md-4",
+                        "content": "Indoor/outdoor living, so that everyone can take their pick.<br>The fresh sea air invigorates the mind, body and soul."
+                    },
+                    "body": {
+                        "class": "text-center text-gray-5",
+                        "html": ""
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "home-grid",
+            "tag": "section",
+            "class": [
+                "home-grid-section"
+            ],
+            "col1": [
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "class": [
+                        "no-arrow py-gutter"
+                    ],
+                    "image": {
+                        "filename": "ctr_home_b03.jpg",
+                        "description": "Crossing The Rock | Villa in Sicily"
+                    }
+                },
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "class": [
+                        "py-3 py-md-4 py-xl-5"
+                    ],
+                    "column": "col-12 text-center px-2 px-sm-3 px-md-5",
+                    "title": {
+                        "tag": "h3",
+                        "class": "text-serif  text-center mb-2",
+                        "content": "Light and airy, inside and out."
+                    },
+                    "body": {
+                        "class": "text-center mb-2",
+                        "html": "Sophisticated interiors are curated with pieces of modern design, antiques and contemporary art.<br><br>\r\nQuality fabrics, linens and iconic Sicilian decorations give the spaces inside the villa character and a creamy tranquillity.<br><br>\r\nThe villa consists of five bedrooms, four bathrooms, two large interconnecting living rooms, a dining room, study, kitchen and tv room."
+                    },
+                    "cta": {
+                        "label": "Explore the Villa",
+                        "href": "the-villa",
+                        "link": true,
+                        "class": "text-center"
+                    }
+                },
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "class": [
+                        "no-arrow py-gutter"
+                    ],
+                    "image": {
+                        "filename": "ctr_home_b06.jpg",
+                        "description": "Crossing The Rock | Villa in Sicily."
+                    }
+                },
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "class": [
+                        "py-3 py-md-4 py-xl-5"
+                    ],
+                    "column": "col-12 text-center px-2 px-sm-3 px-md-5",
+                    "title": {
+                        "tag": "h3",
+                        "class": "text-serif  text-center mb-2",
+                        "content": "Your job is to have a once in a lifetime holiday, let us take care of the rest..."
+                    },
+                    "body": {
+                        "class": "text-center mb-2",
+                        "html": "Our care team make ensure the villa is spick and span on a daily basis.<br><br>\r\nEach morning the housekeeper cleans from top to bottom, while the groundskeeper tidies and maintains the gardens keeping the outdoor spaces neat and tidy.<br><br>\r\nThe breakfast manager Alfio gets each morning started off just right. Alfio goes to purchase the ingredients fresh and serves breakfast at your preferred time.<br><br>\r\nFor any other meal our cook is ready to amaze you with her delicious dishes on request.<br><br>\r\nA driver is available when booked in advance."
+                    }
+                }
+            ],
+            "col2": [
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "class": [
+                        "no-arrow py-gutter"
+                    ],
+                    "image": {
+                        "filename": "ctr_home_b02.jpg",
+                        "description": "Crossing The Rock | Villa in Sicily.",
+                        "class": "patina-1"
+                    }
+                },
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "class": [
+                        "no-arrow py-gutter"
+                    ],
+                    "image": {
+                        "filename": "ctr_home_b05.jpg",
+                        "description": "Crossing The Rock | Villa in Sicily."
+                    }
+                },
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "class": [
+                        "no-arrow py-gutter"
+                    ],
+                    "image": {
+                        "filename": "ctr_home_b04.jpg",
+                        "description": "Crossing The Rock | Villa in Sicily."
+                    }
+                },
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "class": [
+                        "py-3 py-md-4 py-xl-5"
+                    ],
+                    "column": "col-12 text-center px-2 px-sm-3 px-md-5 py-lg-4 py-xl-0",
+                    "title": {
+                        "tag": "h3",
+                        "class": "text-serif  text-center mb-2",
+                        "content": "Eat, drink and be merry."
+                    },
+                    "body": {
+                        "class": "text-center mb-2",
+                        "html": "<p>A continental breakfast is prepared fresh each morning based on guest preferences. \r\nWant to keep it simple? Maybe a cappuccino and a pastry are what you’re after. <br><br>\r\nOr, perhaps you want to make it a breakfast to remember, caviar and salmon coming right up!<br><br>\r\nOur cook extraordinaire is available on request and has an impressive range of dishes in her repertoire.\r\nFrom local Sicilian dishes to Italian classics, we’ve got you covered.</p>"
+                    }
+                },
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "class": [
+                        "no-arrow py-gutter"
+                    ],
+                    "image": {
+                        "filename": "biglietto_crosstherock_uk.jpg",
+                        "description": "Crossing The Rock | Villa in Sicily."
+                    }
+                }
+            ],
+            "col_sm": [
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "class": [
+                        "no-arrow py-gutter"
+                    ],
+                    "image": {
+                        "filename": "ctr_home_b03.jpg",
+                        "description": "Crossing The Rock | Villa in Sicily"
+                    }
+                },
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "class": [
+                        "no-arrow py-gutter"
+                    ],
+                    "image": {
+                        "filename": "ctr_home_b02.jpg",
+                        "description": "Crossing The Rock | Villa in Sicily.",
+                        "class": "patina-1"
+                    }
+                },
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "class": [
+                        "no-arrow py-gutter"
+                    ],
+                    "image": {
+                        "filename": "ctr_home_b05.jpg",
+                        "description": "Crossing The Rock | Villa in Sicily."
+                    }
+                },
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "class": [
+                        "py-3 py-md-4 py-xl-5"
+                    ],
+                    "column": "col-12 text-center px-2 px-sm-3 px-md-5",
+                    "title": {
+                        "tag": "h3",
+                        "class": "text-serif  text-center mb-2",
+                        "content": "Light and airy, inside and out."
+                    },
+                    "body": {
+                        "class": "text-center mb-2",
+                        "html": "Sophisticated interiors are curated with pieces of modern design, antiques and contemporary art.<br><br>\r\nQuality fabrics, linens and iconic Sicilian decorations give the spaces inside the villa character and a creamy tranquillity.<br><br>\r\nThe villa consists of five bedrooms, four bathrooms, two large interconnecting living rooms, a dining room, study, kitchen and tv room."
+                    },
+                    "cta": {
+                        "label": "Explore the Villa",
+                        "href": "the-villa",
+                        "link": true,
+                        "class": "text-center"
+                    }
+                },
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "class": [
+                        "no-arrow py-gutter"
+                    ],
+                    "image": {
+                        "filename": "ctr_home_b06.jpg",
+                        "description": "Crossing The Rock | Villa in Sicily."
+                    }
+                },
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "class": [
+                        "py-3 py-md-4 py-xl-5"
+                    ],
+                    "column": "col-12 text-center px-2 px-sm-3 px-md-5 py-lg-4 py-xl-0",
+                    "title": {
+                        "tag": "h3",
+                        "class": "text-serif  text-center mb-2",
+                        "content": "Eat, drink and be merry."
+                    },
+                    "body": {
+                        "class": "text-center mb-2",
+                        "html": "<p>A continental breakfast is prepared fresh each morning based on guest preferences. \r\nWant to keep it simple? Maybe a cappuccino and a pastry are what you’re after. <br><br>\r\nOr, perhaps you want to make it a breakfast to remember, caviar and salmon coming right up!<br><br>\r\nOur cook extraordinaire is available on request and has an impressive range of dishes in her repertoire.\r\nFrom local Sicilian dishes to Italian classics, we’ve got you covered.</p>"
+                    }
+                },
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "class": [
+                        "no-arrow py-gutter"
+                    ],
+                    "image": {
+                        "filename": "ctr_home_b04.jpg",
+                        "description": "Crossing The Rock | Villa in Sicily."
+                    }
+                },
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "class": [
+                        "no-arrow py-gutter"
+                    ],
+                    "image": {
+                        "filename": "biglietto_crosstherock_uk.jpg",
+                        "description": "Crossing The Rock | Villa in Sicily."
+                    }
+                },
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "class": [
+                        "py-3 py-md-4 py-xl-5"
+                    ],
+                    "column": "col-12 text-center px-2 px-sm-3 px-md-5",
+                    "title": {
+                        "tag": "h3",
+                        "class": "text-serif  text-center mb-2",
+                        "content": "Your job is to have a once in a lifetime holiday, let us take care of the rest..."
+                    },
+                    "body": {
+                        "class": "text-center mb-2",
+                        "html": "Our care team make ensure the villa is spick and span on a daily basis.<br><br>\r\nEach morning the housekeeper cleans from top to bottom, while the groundskeeper tidies and maintains the gardens keeping the outdoor spaces neat and tidy.<br><br>\r\nThe breakfast manager Alfio gets each morning started off just right. Alfio goes to purchase the ingredients fresh and serves breakfast at your preferred time.<br><br>\r\nFor any other meal our cook is ready to amaze you with her delicious dishes on request.<br><br>\r\nA driver is available when booked in advance."
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "carousel",
+            "tag": "section",
+            "class": [
+                "review-section",
+                "py-3",
+                "pb-0"
+            ],
+            "titleBlock": {
+                "layout": "bordered-title",
+                "title": {
+                    "tag": "h3",
+                    "content": "In the words of our esteemed guests",
+                    "class": "h4 text-uppercase text-brick-light mb-0"
+                },
+                "class": "mt-3 mb-2"
+            },
+            "items": [
+                {
+                    "layout": "review",
+                    "author": "Brad from USA",
+                    "body": "Crossing the Rock was fascinating! The view from pool and veranda was priceless. We loved the breakfast staff member. The maid service was wonderful. The cooks we hired were just great!",
+                    "class": "py-3"
+                },
+                {
+                    "layout": "review",
+                    "author": "Paul from Australia",
+                    "body": "Crossing the Rock is awesome.",
+                    "class": "py-3"
+                },
+                {
+                    "layout": "review",
+                    "author": "Ed from Italy",
+                    "body": "Everything was fabulous at Crossing the Rock.",
+                    "class": "py-3"
+                },
+                {
+                    "layout": "review",
+                    "author": "Maia from UK",
+                    "body": "Crossing is beautiful and very well appointed. We had a marvellous time. Many thanks.",
+                    "class": "py-3"
+                }
+            ]
+        },
+        {
+            "layout": "flex-grid",
+            "tag": "section",
+            "class": [
+                "press-logo-section",
+                "py-3",
+                "pt-0"
+            ],
+            "titleBlock": {
+                "layout": "bordered-title",
+                "title": {
+                    "tag": "h3",
+                    "content": "Read up on what the \"experts\" say about Crossing Collection",
+                    "class": "h4 text-uppercase text-brick-light mb-0"
+                },
+                "class": "mt-3 mb-2"
+            },
+            "items": [
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/The_Guardian.png",
+                    "description": "Go to press page",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "press",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/ultratravel-Black_01.png",
+                    "description": "Go to press page",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "press",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/departureslogo.png",
+                    "description": "Go to press page",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "press",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/sophisticatedliving.png",
+                    "description": "Go to press page",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "press",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/thenytimes_travel.png",
+                    "description": "Go to press page",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "press",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/T-L_MASTER_LOGO.png",
+                    "description": "Go to press page",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "press",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/The_Telegraph_logo.png",
+                    "description": "Go to press page",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "press",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/louisvuitton.png",
+                    "description": "Go to press page",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "press",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/ELLE.png",
+                    "description": "Go to press page",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "press",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/TBAF_RVB.png",
+                    "description": "Go to press page",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "press",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/national-geographic-traveler.png",
+                    "description": "Go to press page",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "press",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/Conde_Nast_Traveler_logo.png",
+                    "description": "Go to press page",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "press",
+                        "link": true
+                    }
+                }
+            ],
+            "cta": {
+                "label": "Read travel articles here",
+                "href": "press",
+                "class": "text-center",
+                "link": true
+            }
+        }
+    ],
+    "title": "Crossing The Rock",
+    "meta": {
+        "image": "ctr_home_meta.jpg",
+        "image_width": 1200,
+        "image_height": 627,
+        "description": "Crossing The Rock | Welcome",
+        "og:title": "Crossing The Rock",
+        "og:image": "ctr_home_meta.jpg",
+        "og:description": "Crossing The Rock | Welcome."
+    }
+}

@@ -1,0 +1,30 @@
+{
+    "sections": [
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "header-spacing-section",
+                "bg-gray-5"
+            ]
+        },
+        {
+            "layout": "container",
+            "tag": "section",
+            "class": [
+                "description-section bg-white  pt-3 _py-sm-5"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-small",
+                    "body": {
+                        "class": "text-small text-gray-5",
+                        "html": "<h2>PRIVACY POLICY</h2>\n<p>(pursuant to Article 13 of EU Regulation 2016/679 &ndash; GDPR)</p>\n\n<h3>1. Data Controller</h3>\n<p>The Data Controller is:</p>\n<p><strong>Alfio Puglisi</strong><br>Via Scalo Grande 14, 95024 Acireale (CT) &ndash; Italy<br>Email: alfiopuglisi@crossingcondotti.com<br>Tel: +39 02 86891160</p>\n\n<h3>2. Types of Data Processed</h3>\n<p>This website does not require or collect personal data directly from users.</p>\n<p>No contact forms, booking systems, or user data entry fields are present on the website.</p>\n<p>However, during navigation, certain technical data may be collected automatically.</p>\n<p><strong>Browsing Data</strong></p>\n<p>During navigation, the following data may be collected:</p>\n<ul>\n<li>IP address</li>\n<li>Date and time of access</li>\n<li>Browser and device type</li>\n<li>Pages visited</li>\n</ul>\n<p><strong>Data collected via Google Analytics</strong></p>\n<p>This website uses Google Analytics, a service provided by <strong>Google LLC</strong> and/or Google Ireland Limited, to collect aggregated and anonymized statistical information on website usage, subject to user consent.</p>\n\n<h4>2.1 Links to Social Networks</h4>\n<p>The website may contain links to the Instagram profile &ldquo;crossing_collection&rdquo; on Instagram. Any interaction with this platform is governed by the privacy policies of the social network.</p>\n\n<h3>3. Purposes and Legal Basis of Processing</h3>\n<p>Data may be processed for the following purposes:</p>\n<ul>\n<li><strong>Website operation and security</strong><br>Legal basis: legitimate interest (Art. 6(1)(f) GDPR)</li>\n<li><strong>Statistical analysis of website usage</strong><br>Legal basis: user consent (Art. 6(1)(a) GDPR)</li>\n</ul>\n\n<h3>4. Methods of Processing</h3>\n<p>Processing is carried out using electronic and digital tools, with appropriate technical and organizational measures in place to ensure the confidentiality, integrity, and availability of data.</p>\n\n<h3>5. Data Recipients</h3>\n<p>Data may be processed by:</p>\n<ul>\n<li>Authorized personnel of the Data Controller</li>\n<li><strong>Altura Labs S.r.l.</strong>, acting as the website hosting provider</li>\n<li>Google LLC and/or Google Ireland Limited (analytics services)</li>\n</ul>\n\n<h3>6. External Links and Third-Party Services</h3>\n<p>This website may provide users with contact options via telephone and may include links or redirections to third-party platforms, including <strong>The Thinking Traveller Ltd</strong>, based in the United Kingdom.</p>\n<p>Any personal data voluntarily provided by users through such external channels (including telephone contact or third-party booking platforms) is processed independently by these entities, which act as separate Data Controllers.</p>\n<p>The Data Controller of this website does not collect, access, or otherwise process personal data transmitted through such third-party services.</p>\n\n<h3>7. Data Transfers Outside the EU</h3>\n<p>The use of Google Analytics may involve the transfer of data to countries outside the European Union. Such transfers are carried out in accordance with the safeguards provided by Articles 44 et seq. of the GDPR.</p>\n\n<h3>8. Data Retention</h3>\n<ul>\n<li>Analytics data: up to 24 months</li>\n<li>Technical browsing data: retained for the time strictly necessary for the proper functioning and security of the website</li>\n</ul>\n\n<h3>9. Data Subject Rights</h3>\n<p>Pursuant to Articles 15&ndash;22 of the GDPR, users have the right to:</p>\n<ul>\n<li>Access their personal data</li>\n<li>Request rectification or erasure</li>\n<li>Restrict or object to processing</li>\n<li>Request data portability</li>\n<li>Withdraw consent at any time</li>\n<li>Lodge a complaint with the Italian Data Protection Authority</li>\n</ul>\n<p>Requests may be submitted to: alfiopuglisi@crossingcondotti.com</p>\n\n<h3>10. Nature of Data Provision</h3>\n<p>Users are not required to provide personal data to browse this website.</p>\n<p>The use of analytical cookies is optional and subject to user consent.</p>\n\n<h2>COOKIE POLICY</h2>\n<p>(pursuant to EU Regulation 2016/679 and applicable Data Protection Authority Guidelines)</p>\n\n<h3>11. Types of Cookies Used</h3>\n<p>This website uses the following categories of cookies:</p>\n<p><strong>a) Technical cookies (necessary)</strong></p>\n<p>These cookies are essential for the proper functioning of the website. They do not require user consent.</p>\n<p><strong>b) Analytical cookies</strong></p>\n<p>This website uses Google Analytics to collect aggregated and anonymized information on website usage.</p>\n<p>These cookies are activated only with the user's prior consent. Users can accept or reject cookies via the cookie banner and may modify their preferences at any time. IP anonymization is enabled where technically feasible. No profiling or marketing cookies are used.</p>\n\n<h3>12. Legal Basis</h3>\n<ul>\n<li>Technical cookies &rarr; legitimate interest</li>\n<li>Analytical cookies &rarr; user consent</li>\n</ul>\n\n<h3>13. Cookie Duration</h3>\n<p>Cookies may be:</p>\n<ul>\n<li>Session cookies (deleted when the browser is closed)</li>\n<li>Persistent cookies (stored until expiration)</li>\n</ul>\n<p>Analytical cookies are retained for a maximum of 13 months.</p>"
+                    }
+                }
+            ]
+        }
+    ]
+}

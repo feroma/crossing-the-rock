@@ -1,0 +1,132 @@
+{
+    "sections": [
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "intro-section"
+            ],
+            "items": [
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6 col-lg-4",
+                    "title": {
+                        "tag": "h1",
+                        "class": "text-white text-center mb-0",
+                        "content": "A charming seaside oasis with plenty to explore nearby."
+                    },
+                    "body": {
+                        "class": "text-white text-center",
+                        "html": ""
+                    },
+                    "image": {
+                        "filename": "ctr_sicily_01.jpg",
+                        "description": "",
+                        "class": "patina-1"
+                    },
+                    "class": [
+                        "mobile-bottom-arrow"
+                    ]
+                }
+            ]
+        },
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "description-section bg-white  py-3 _py-sm-5"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6",
+                    "title": {
+                        "tag": "h2",
+                        "class": "h2 text-center text-gray-5 mb-3 mb-md-4",
+                        "content": ""
+                    },
+                    "body": {
+                        "class": "text-center text-gray-5",
+                        "html": "<p>Crossing the Rock is perched right on the coastline in a quaint fishing village called Santa Maria La Scala. Stepping out of the villa is like going back in time to the 1930’s. Take a stroll in the morning and you will find a group of locals gathered in the small piazza chattering about what the day ahead holds.<br><br>A couple of fish restaurants, a bakery and a pizzeria make up the village which has been frozen in time.\r\nZoom out and you’ll see that we are between Catania and Taormina with Mount Etna behind us.</p>"
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "map",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white d-none d-sm-block"
+            ],
+            "image": {
+                "filename": "mappa.jpg",
+                "description": "Milano is a well-connected little city, see options on how to get to us below."
+            }
+        },
+        {
+            "layout": "gallery1",
+            "tag": "section",
+            "class": [
+                "gallery-section bg-gray-6 d-sm-none pt-3 mb-3"
+            ],
+            "title": "On the map",
+            "items": [
+                {
+                    "filename": "mappa.jpg",
+                    "description": "Milano is a well-connected little city, see options on how to get to us below.",
+                    "class": "gal-height"
+                }
+            ]
+        },
+        {
+            "layout": "default",
+            "tag": "section",
+            "title": {
+                "tag": "h2",
+                "class": "text-gray-5 text-center mb-2",
+                "content": "Milano is a well-connected little city, see options on how to get to us below."
+            },
+            "class": [
+                "where-section bg-white py-3 _py-lg-5"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6",
+                    "title": {
+                        "tag": "h2",
+                        "class": "h3 text-center text-gray-5 mb-3 mb-md-4",
+                        "content": "A short car ride will get you to:"
+                    },
+                    "body": {
+                        "class": "text-center spanned-lines text-gray-5",
+                        "html": "<p><span>Catania Airport</span><span class=\"line\"></span><strong>in 40 minutes</strong></p>\r\n<p><span>Mount Etna</span><span class=\"line\"></span> <strong>in 40 minutes</strong></p>\r\n<p><span>Taormina</span><span class=\"line\"></span> <strong>in 45 minutes</strong></p>\r\n<p><span>Siracusa</span><span class=\"line\"></span> <strong>in 75 minutes</strong></p>\r\n<p><span>Noto</span><span class=\"line\"></span> <strong>in 90 minutes</strong></p>\r\n<p><span>Palermo</span><span class=\"line\"></span> <strong>in 150 minutes</strong>\r\n</p>"
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "googlemaps-section bg-white py-3"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12",
+                    "cta": {
+                        "label": "Open Google Map",
+                        "href": "https://www.google.it/maps/place/Via+Scalo+Grande,+14%2F18,+95024+Acireale+CT/@37.6188876,15.1716501,17z/data=!3m1!4b1!4m5!3m4!1s0x1313f9aa220b80f9:0xd262cc9562d65865!8m2!3d37.6188834!4d15.174225?entry=ttu&g_ep=EgoyMDI0MTExOS4yIKXMDSoASAFQAw%3D%3D",
+                        "class": "text-center",
+                        "target": "_blank"
+                    }
+                }
+            ]
+        }
+    ]
+}
